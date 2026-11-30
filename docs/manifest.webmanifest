@@ -1,0 +1,15 @@
+{
+  "name": "KRD HANDY — Наряд (DEMO)",
+  "short_name": "КН Наряд",
+  "description": "UX-first мобильная PWA и Telegram Mini App concept. Только тестовые данные, без платежей и авторизации на клиенте.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0a0a0a",
+  "theme_color": "#0a0a0a",
+  "lang": "ru",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

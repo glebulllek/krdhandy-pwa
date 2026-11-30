@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0a0a0a">
+<meta name="description" content="KRD HANDY — UX-first мобильная PWA / Telegram Mini App concept. DEMO, тестовые данные.">
+<title>KRD HANDY — Наряд / DEMO</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="device">
+  <header class="top">
+    <div class="brand"><i>КН</i><span><b>KRD HANDY</b><small id="roleLine">НАРЯД · ИСПОЛНИТЕЛЬ</small></span></div>
+    <span class="chip" id="ctxChip">DEMO</span>
+  </header>
+
+  <nav class="tabs" id="tabs" aria-label="Основная навигация">
+    <button class="on" type="button" data-tab="home"><b>◈</b>Главная</button>
+    <button type="button" data-tab="list"><b>≡</b>Заказы</button>
+    <button type="button" data-tab="deals"><b>◇</b>Сделки</button>
+    <button type="button" data-tab="profile"><b>○</b>Профиль</button>
+  </nav>
+
+  <div class="strip" id="strip" aria-label="Сводка"></div>
+
+  <main id="panels">
+    <section id="panel-home" class="panel" data-tab="home"></section>
+    <section id="panel-list" class="panel" data-tab="list" hidden></section>
+    <section id="panel-deals" class="panel" data-tab="deals" hidden></section>
+    <section id="panel-profile" class="panel" data-tab="profile" hidden></section>
+  </main>
+
+  <div class="cta" id="ctaBar"><button type="button" id="primaryCta">Откликнуться</button><small id="ctaNote">ПУБЛИКАЦИЯ БЕСПЛАТНА · КОМИССИЯ 10% ПОСЛЕ «БЕРУ ЗАКАЗ»</small></div>
+
+  <div class="sheet" id="sheet" hidden>
+    <div class="sheet-head"><button type="button" id="sheetBack">← Назад</button><b id="sheetTitle">Новый отклик</b><button type="button" id="sheetClose">×</button></div>
+    <div class="sheet-body" id="sheetBody"></div>
+    <div class="sheet-foot"><button type="button" id="sheetNext">ПОДТВЕРДИТЬ →</button></div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
